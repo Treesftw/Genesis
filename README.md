@@ -7,7 +7,7 @@
 <p align="center"><em>Your setup, your settings, and your updates, all looked after by one tiny launcher.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=63&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
+  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=64&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
   <br>
   <img alt="Platform: Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-2F80ED?style=for-the-badge" height="24">
   &nbsp;
@@ -15,8 +15,6 @@
   &nbsp;
   <img alt="Signed and verified updates" src="https://img.shields.io/badge/Updates-Signed%20%26%20verified-C77D1F?style=for-the-badge" height="24">
 </p>
-
----
 
 <p align="center">
   Nexus is a single-file launcher for people who already have the supported program.<br>
@@ -26,99 +24,38 @@
 
 <p align="center"><em>No program files are included, so you will need your own copy of the supported program.</em></p>
 
-## ✨ At a glance
+## Features
 
-| | |
-|---|---|
-| ▶️ **One-click start** | Press **PLAY**, done |
-| ⚙️ **Every setting in one place** | Resolution, frame rate, upscaling and more |
-| 🔄 **Two kinds of updates** | The graphics pack *and* Nexus itself update from inside the app |
-| 💾 **Automatic data backups** | Timestamped backups you can restore any time |
-| 🧰 **Built-in repairs** | Verify, fix and diagnose problems without touching files yourself |
-| 📴 **Works offline** | The Nexus engine travels inside the exe, ready to install |
+- Press **PLAY** and you're in. The button reads STARTING until the game window appears, then RUNNING with your session timer. STOP is always there.
+- First run does the work itself: it converts the game, prepares the texture packs, and applies the shipped PS5 Pro defaults. Your old settings file stays next to them as `lmb.toml.pre-native.bak`.
+- Everything adjustable is in the Settings tab: display mode, resolution, frame rate, performance preset, streaming budget, shader warm-up, button prompts, DLC licenses, and mouse and keyboard on or off.
+- Mouse and keyboard is handled by [JF PC Native Controls](https://git.gtahub.st/jfmmm/jf-pc-native-controls) (GPL-3.0-or-later). Your keys survive updates.
+- Updates are signed and automatic. Nexus checks on launch and while it stays open, verifies before it replaces anything, and restarts into the new version. The carried engine updates along with the app, and a short popup shows what changed.
+- Backups are taken around your sessions, and the Restore tab can reinstall any published build.
+- The engine travels inside the exe, so first-time setup also works offline.
+- Need to fix something? Verify and Repair are one click each, the shader cache can be cleared from the app, and a diagnostic report can be copied when you need help.
 
----
-
-## ▶️ Main button
-
-- **One default setup** always applies, and your chosen resolution is never changed for you.
-- **One big PLAY button** starts the pack, and the live log stays visible in the app.
-- **Stop button and session timer** show how long you have run it, and Nexus keeps your session when you finish.
-
-## ⚙️ Settings, without the config files
-
-- **Resolution** can be up to 4K, or it can stay at the program's own size.
-- **Frame rate** can be 30, 40, 60, a custom cap, or uncapped.
-- **Streaming budget** helps cards with less memory by lowering streamed texture detail.
-- **Your owned add-ons** are recognised by the program when you list them here.
-- **Shader warm-up** can compile everything up front, only what is needed, or nothing until you run it.
-- **Upscalers** are set in the program's menu and are kept between sessions.
-
-## 🖼️ Picture & performance
-
-- You can switch between Quality, Balanced, and Max FPS presets with one click.
-- You can run it in borderless or windowed mode, whichever you prefer.
-- Button prompts can follow your controller, or you can pick PC or controller symbols.
-- Keyboard users can turn on mouse and keyboard mode with [JF PC Native Controls](https://git.gtahub.st/jfmmm/jf-pc-native-controls) (GPL-3.0-or-later).
-
-## 🔧 Maintenance & repairs
-
-- **Graphics fix** selects your high-performance GPU and sets up the shader heap.
-- **Verify** checks every pack file and re-fetches anything missing or damaged.
-- **Repair** restores any file that differs from the official build.
-- **Clear shader cache** gives you a clean rebuild if stuttering persists.
-- **Last-launch triage** explains failures in plain English by reading the log.
-- You can copy a diagnostic report from the app when you need to ask for help.
-
-## 🔄 Updating the graphics pack
-
-- A **“New” badge** appears when a newer build is available, and nothing installs until you click.
-- You can turn on auto-update on launch if you want pack updates handled for you.
-- **Restore tab** lets you install any published build, changelog included.
-- Your data and settings are always kept.
-- Installed archives stay on your PC as verified copies, so they can be reinstalled offline.
-
-## 🚀 Updating Nexus itself
-
-- Nexus checks for a new version when it starts, when its window gets focus, and then every minute while it stays open. It verifies the signature and checksum before replacing anything.
-- After an update installs, Nexus shows what changed in a popup window. You can turn those popups off in Settings, or with the switch inside the popup.
-- The Updates page pulls its changelog and recent release list from this GitHub repository.
-- With automatic updates off, the Updates page offers **Download** with a progress readout, and Nexus restarts itself as soon as the download finishes.
-- With automatic updates on, Nexus downloads and applies updates itself at launch. If the program is running, it waits and leaves the Restart button for you instead.
-- The old file is kept as a fallback until the new one runs.
-
-> **Coming from an older copy?** Replace your `Nexus.exe` with the download below **once**. After that, updates arrive inside the app.
-
-## 💾 Data backups
-
-- Nexus takes automatic, timestamped backups of your data around your running sessions.
-- You can restore any backup from the list, and Nexus checks it before restoring.
-
-## 🛡️ Safe by design
-
-- Downloads are checked against their published checksums, and blocked optional files are simply skipped.
-- Nexus never disables your antivirus, and it never restores quarantined files for you.
-- If a download is blocked, Nexus stops before extracting anything and points you to Windows Security.
-- The Nexus engine travels inside the exe, so first-time setup works offline.
-
-## 📍 Portable & tidy
-
-- There is nothing to install. You only need WebView2, which ships with Windows 11.
-- Paths are found automatically, and you can change or move them in Settings.
-- Optional pack and program overrides are available for unusual setups.
-- You can choose whether Nexus starts with Windows, starts in the tray, and what happens when you close it.
-
----
-
-## 📥 Getting started
+## Getting started
 
 1. Download **`Nexus.exe`** from the [latest release](https://github.com/Treesftw/Nexus/releases/latest). That single file is the whole app.
-2. Run it, and first-run setup will find your folders or ask where they are.
+2. Run it. First-run setup finds your folders or asks where they are, then prepares everything (this can take a few minutes the first time).
 3. Press **PLAY**.
 
 **Requirements:** Windows 10/11 (64-bit), your own copy of the supported program, and the [WebView2 runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2) (already on Windows 11).
 
 **Verify your download:** every release includes `SHA256SUMS.txt` beside the exe.
+
+## Good to know
+
+- Downloads are verified before anything is extracted. If Windows Security blocks a file, Nexus stops and points you there. It never disables your antivirus or restores quarantined files for you.
+- Your saves and settings are kept through updates and repairs.
+- Paths are found automatically and can be changed in Settings. Nexus can also start with Windows, start in the tray, and choose what happens when you close it.
+- Coming from an older copy? Replace your `Nexus.exe` with the download above once. After that, updates arrive inside the app.
+
+## Credits
+
+- Engine: open-source, GPL-3.0-or-later.
+- Mouse and keyboard: [JF PC Native Controls](https://git.gtahub.st/jfmmm/jf-pc-native-controls), GPL-3.0-or-later.
 
 ---
 
