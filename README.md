@@ -29,7 +29,7 @@
 - Press **PLAY** and you're in. The button reads STARTING until the game window appears, then RUNNING with your session timer. STOP is always there.
 - First run does the work itself: it converts the game, prepares the texture packs, and applies the shipped PS5 Pro defaults. Your old settings file stays next to them as `lmb.toml.pre-native.bak`.
 - Everything adjustable is in the Settings tab: display mode, resolution, frame rate, performance preset, streaming budget, shader warm-up, button prompts, DLC licenses, and mouse and keyboard on or off.
-- Mouse and keyboard is handled by [JF PC Native Controls](https://git.gtahub.st/jfmmm/jf-pc-native-controls) (GPL-3.0-or-later). Your keys survive updates.
+- Mouse and keyboard support is built in. Your keys survive updates.
 - Updates are signed and automatic. Genesis checks on launch and while it stays open, verifies before it replaces anything, and restarts into the new version. The carried engine updates along with the app, and a short popup shows what changed.
 - Backups are taken around your sessions, and the Restore tab can reinstall any published build.
 - The engine travels inside the exe, so first-time setup also works offline.
@@ -55,7 +55,6 @@
 ## Credits
 
 - Engine: open-source, GPL-3.0-or-later.
-- Mouse and keyboard: [JF PC Native Controls](https://git.gtahub.st/jfmmm/jf-pc-native-controls), GPL-3.0-or-later.
 
 ---
 
